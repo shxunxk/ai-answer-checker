@@ -2,7 +2,18 @@
 
 Check a support reply against a policy locally with Python 3.10+ and the standard library. No setup or API key required.
 
-## Try it
+## Interactive terminal
+
+The React interface uses Ink to display verdicts and evidence from the Python checker. Install Node.js 22.12+ and Python 3.10+ with the `python` command on your PATH. From the repository root, run `npm ci` once, then `npm start`. Enter the policy and AI answer on separate lines.
+
+| Task | Command |
+| --- | --- |
+| Try a mixed answer | `npm start -- --demo` |
+| Check short text | `node cli.js "Shipping is free." "Shipping is free. Returns are free."` |
+| Check multiline files | `node cli.js --files policy.txt answer.txt` |
+| Run both test suites | `npm test` |
+
+## Python CLI (JSON)
 
 ```sh
 python checker.py "Standard shipping is free. You cannot return gift cards." "Standard shipping is free and you can return gift cards. Express shipping is free."
